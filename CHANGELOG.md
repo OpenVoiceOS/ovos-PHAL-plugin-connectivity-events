@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.7a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.7a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.6a2...0.1.7a1)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#47](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/47) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.6a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.6a2) (2026-07-31)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.6a1...0.1.6a2)
