@@ -30,7 +30,9 @@ Any HTTP response is a success, whatever its status code.
 
 ## When a check runs
 
-The plugin runs one check when it starts, and then one check each `check_interval` seconds.
+The plugin runs one check when it starts.
+After that check, and after each timed check, it waits `check_interval` seconds.
+Then it runs the next timed check.
 It also runs a check for each `ovos.PHAL.internet_check` message.
 With `disable_scheduled_checks`, only the message starts a check.
 
@@ -49,7 +51,8 @@ The plugin keeps one state. The names and numbers follow the connectivity states
 ## Test addresses
 
 The tests come from `ovos_utils.network_utils` in [ovos-utils](https://github.com/OpenVoiceOS/ovos-utils/blob/dev/ovos_utils/network_utils.py).
-That module reads these keys from the top-level `network_tests` section of `mycroft.conf`:
+That module reads these keys from the top-level `network_tests` section of `mycroft.conf`.
+The defaults are the values of `_DEFAULT_TEST_CONFIG` in that module:
 
 | Key | Default | Used by |
 |---|---|---|

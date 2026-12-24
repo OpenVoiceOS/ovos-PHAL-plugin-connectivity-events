@@ -79,7 +79,8 @@ The timeout is 10 seconds because the DNS test alone can wait 6 seconds when a n
 
 | Page | What you get there |
 |---|---|
-| [Documentation index](docs/index.md) | The pages of this repository, in reading order |
+| [How a check works](docs/connectivity-check.md) | The tests, the states, the test addresses and the limits |
+| [Bus messages](docs/bus-messages.md) | The request, the response and the messages for each change of state |
 | [OVOS technical manual: PHAL](https://openvoiceos.github.io/beta-technical-manual/phal/) | The PHAL services, plugin loading and the plugin list |
 
 ## Related projects

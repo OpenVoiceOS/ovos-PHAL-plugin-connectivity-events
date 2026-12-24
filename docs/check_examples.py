@@ -158,6 +158,15 @@ asked = {n.args[0].value for n in ast.walk(ast.parse(python))
          if isinstance(n, ast.Call) and getattr(n.func, "id", "") == "Message"}
 compare("messages in the Python example", asked, received)
 
+# data keys of the response
+response = next(c for c in calls if c.func.attr == "response")
+keys = [k.value for k in response.args[0].keys]
+row = next(r for r in message_rows if ticked(r[0])[0].endswith(".response"))
+compare("data of the response", ticked(row[2]), keys)
+compare("data keys in the Python example",
+        {n.slice.value for n in ast.walk(ast.parse(python)) if isinstance(n, ast.Subscript)},
+        set(keys))
+
 print("NOT_RUN: the Python example of readme.md needs a messagebus and ovos-PHAL")
 for error in errors:
     print(f"DIFFERENT {error}")

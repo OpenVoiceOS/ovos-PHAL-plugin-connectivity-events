@@ -58,9 +58,11 @@ A timed check uses a request that the plugin makes itself.
 
 ## A service that uses these messages
 
-[ovos-core](https://github.com/OpenVoiceOS/ovos-core) uses them when `skills.use_deferred_loading` is `true`.
-It then asks for a check at start.
-It loads the skills that wait for the network or the internet when the connection message arrives.
+[ovos-core](https://github.com/OpenVoiceOS/ovos-core) uses them to load the skills that wait for the network or the internet.
+For this, it asks for a check at start.
+It loads those skills when the connection message arrives.
+ovos-core 2.1.1 always does this.
+From the prerelease 2.1.4a1, ovos-core does this only when `skills.use_deferred_loading` is `true`.
 
 ---
 [← Prev](connectivity-check.md) · [Home](index.md)
