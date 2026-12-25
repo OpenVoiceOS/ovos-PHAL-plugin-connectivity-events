@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.8a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.8a2) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.8a1...0.1.8a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#52](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/52) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.8a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.8a1) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.7a1...0.1.8a1)
