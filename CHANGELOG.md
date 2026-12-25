@@ -1,16 +1,81 @@
 # Changelog
 
-## [0.1.3a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.3a1) (2025-11-05)
+## [0.1.8a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.8a2) (2026-12-25)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/V0.1.2...0.1.3a1)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.8a1...0.1.8a2)
 
 **Merged pull requests:**
 
-- Update ovos-plugin-manager version range [\#24](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/24) ([JarbasAl](https://github.com/JarbasAl))
+- docs: rewrite the README and add a docs folder [\#52](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/52) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
-## [V0.1.2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/V0.1.2) (2025-06-08)
+## [0.1.8a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.8a1) (2026-12-23)
 
-[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.2...V0.1.2)
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.7a1...0.1.8a1)
+
+**Merged pull requests:**
+
+- fix: run the test and check workflows on pushes to dev [\#46](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/46) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.7a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.7a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.6a2...0.1.7a1)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#47](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/47) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [0.1.6a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.6a2) (2026-07-31)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.6a1...0.1.6a2)
+
+**Merged pull requests:**
+
+- docs: rewrite README in Simplified Technical English [\#44](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/44) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.1.6a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.6a1) (2026-06-16)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.5a2...0.1.6a1)
+
+**Merged pull requests:**
+
+- fix: require ovos-plugin-manager\>=2.1.0 for opm.\* entry points and cap ovos-\* deps at next major [\#42](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/42) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.1.5a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.5a2) (2026-06-16)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.4a3...0.1.5a2)
+
+**Merged pull requests:**
+
+- chore: add missing shared CI workflows [\#40](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/40) ([JarbasAl](https://github.com/JarbasAl))
+- fix\(deps\): allow ovos-bus-client 2.x \(widen cap to \<3.0.0\) [\#35](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/35) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.1.4a3](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.4a3) (2025-12-19)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.4a2...0.1.4a3)
+
+**Merged pull requests:**
+
+- Update dependency python to 3.14 [\#27](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/27) ([renovate[bot]](https://github.com/apps/renovate))
+
+## [0.1.4a2](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.4a2) (2025-12-19)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.4a1...0.1.4a2)
+
+**Merged pull requests:**
+
+- Update actions/setup-python action to v6 [\#31](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/31) ([renovate[bot]](https://github.com/apps/renovate))
+
+## [0.1.4a1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/0.1.4a1) (2025-12-18)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/V0.1.3...0.1.4a1)
+
+**Merged pull requests:**
+
+- chore: Configure Renovate [\#26](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/pull/26) ([renovate[bot]](https://github.com/apps/renovate))
+
+## [V0.1.3](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/tree/V0.1.3) (2025-11-05)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-connectivity-events/compare/0.1.3...V0.1.3)
 
 
 
